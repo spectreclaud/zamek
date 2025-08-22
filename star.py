@@ -1,0 +1,18 @@
+import turtle
+monty = turtle.Turtle()
+monty.shape("star")
+
+monty.color('green')
+monty.fillcolor('green')
+monty.begin_fill()
+monty.forward(100)
+monty.right(144)
+monty.forward(100)
+monty.right(144)
+monty.forward(100)
+monty.right(144)
+monty.forward(100)
+monty.right(144)
+monty.forward(100)
+monty.right(144)
+monty.end_fill()
